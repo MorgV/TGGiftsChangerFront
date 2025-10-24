@@ -1,0 +1,33 @@
+.homeCard {
+	background-color: #a770fe;
+	position: relative;
+	z-index: 10;
+	overflow: hidden;
+}
+
+.decorImage {
+	position: absolute;
+	right: -20px;
+	bottom: -5px;
+	height: 85%;
+	min-width: 100px;
+	pointer-events: none;
+	user-select: none;
+	z-index: 0;
+}
+
+.imageToBg {
+	position: relative;
+	z-index: 1;
+}
+
+.title {
+	margin-bottom: 8px;
+	letter-spacing: -0.56px;
+}
+
+.subtitle {
+	margin-bottom: 13px;
+	max-width: 270px;
+	letter-spacing: -0.14px;
+}

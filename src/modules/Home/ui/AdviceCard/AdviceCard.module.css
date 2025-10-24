@@ -1,0 +1,35 @@
+/* AdviceCard.module.css */
+.details {
+	background: var(--color-generic-primary);
+	padding: 16px;
+	border-radius: 16px;
+}
+.detailsTitle {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding-bottom: 12px;
+}
+.detailsTitleText {
+	display: flex;
+	align-items: start;
+	gap: 8px;
+}
+
+.detailsText {
+	padding-top: 12px;
+}
+
+.skeletonWeatherDetails {
+	padding: 16px;
+	border-radius: 16px;
+	min-height: 200px;
+}
+.errorWrapper {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-direction: column;
+	padding: 11px 0px;
+	text-align: center;
+}

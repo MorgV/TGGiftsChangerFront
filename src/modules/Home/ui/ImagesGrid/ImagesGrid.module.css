@@ -1,0 +1,72 @@
+.grid {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 10px;
+	background-color: var(--color-generic-primary);
+	padding: 16px;
+	border-radius: 16px;
+}
+
+.gridItem {
+	position: relative;
+	overflow: hidden;
+	border-radius: 12px;
+	background-color: var(--color-generic-secondary);
+	height: 100%;
+	aspect-ratio: 1/1;
+
+	img {
+		padding: 7px 5px;
+	}
+}
+
+.gridErrorItem {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	text-align: center;
+}
+
+.colSpan2 {
+	grid-column: span 2;
+}
+
+.rowSpan2 {
+	grid-row: span 2;
+}
+
+.image {
+	width: 100% !important;
+	height: 100% !important;
+	object-fit: cover;
+}
+
+.skeletonImagesGrid {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	grid-template-rows: repeat(3, 100px); /* 3 строки */
+	gap: 10px;
+	padding: 16px;
+	border-radius: 16px;
+	background-color: white;
+	width: 100%; /* ширина можно подстроить */
+}
+
+.skeletonGridItem {
+	aspect-ratio: 1/1;
+	background-color: #ede7fc;
+	border-radius: 12px;
+}
+
+/* Большая ячейка слева сверху — занимает 2 колонки и 2 строки */
+.minHeightBig {
+	grid-column: span 2;
+	grid-row: span 2;
+	height: 100% !important;
+}
+
+/* Маленькие ячейки — по 1 */
+.minHeight {
+	height: 100% !important;
+}

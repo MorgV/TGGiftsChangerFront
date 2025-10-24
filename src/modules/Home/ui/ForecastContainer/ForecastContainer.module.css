@@ -1,0 +1,50 @@
+.container {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+	background-color: var(--color-generic-primary);
+	padding: 16px;
+	border-radius: 12px;
+}
+
+.item {
+	display: flex;
+	align-items: center;
+	justify-content: flex-start;
+	gap: 24px;
+}
+
+/* Колонки растягиваются равномерно */
+.item > * {
+	flex-grow: 1; /* равномерный рост */
+	flex-basis: 0; /* базовая ширина 0 для равного деления */
+	min-width: 60px; /* минимальная ширина */
+}
+.day {
+	flex-grow: 0; /* чтобы не растягивался */
+	flex-shrink: 1; /* чтобы мог сжиматься */
+	flex-basis: 60px; /* базовая ширина колонки */
+	min-width: 40px; /* минимальная ширина */
+	max-width: 80px; /* максимальная ширина */
+	text-overflow: ellipsis; /* если текст длиннее — покажет ... */
+	white-space: nowrap; /* запретить перенос на новую строку */
+}
+
+/* Иконка фиксированного размера, не растягивается */
+.icon {
+	flex-grow: 0;
+	flex-shrink: 0;
+	width: 32px;
+	height: 32px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+@media (max-width: 390px) {
+	.item > * {
+		font-size: 10px;
+	}
+	.container {
+		overflow-x: auto;
+	}
+}

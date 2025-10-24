@@ -1,0 +1,50 @@
+.text {
+	margin: 0;
+	padding: 0;
+}
+
+/* predefined variants */
+.title {
+	font: var(--font-title);
+}
+
+.header {
+	font: var(--font-header);
+}
+
+.large {
+	font: var(--font-large);
+}
+
+.medium {
+	font: var(--font-medium);
+}
+
+.small {
+	font: var(--font-small);
+}
+
+.small-2 {
+	font: var(--font-small-2);
+}
+
+/* predefined colors */
+.color-primary {
+	color: var(--color-text-primary);
+}
+
+.color-secondary {
+	color: var(--color-text-secondary);
+}
+
+.color-secondary-2 {
+	color: var(--color-text-secondary-2);
+}
+
+.color-inverse {
+	color: var(--color-text-inverse);
+}
+
+.color-brand {
+	color: var(--color-text-brand);
+}

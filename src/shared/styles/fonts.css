@@ -1,0 +1,20 @@
+@font-face {
+	font-family: "Inter Text Regular";
+	src: url("/fonts/inter/static/Inter_24pt-Regular.ttf") format("truetype");
+	font-weight: 400;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: "Inter Text Medium";
+	src: url("/fonts/inter/static/Inter_24pt-Medium.ttf") format("truetype");
+	font-weight: 500;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: "Inter Text SemiBold";
+	src: url("/fonts/inter/static/Inter_24pt-SemiBold.ttf") format("truetype");
+	font-weight: 600;
+	font-style: normal;
+}

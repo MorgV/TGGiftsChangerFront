@@ -1,0 +1,29 @@
+@import "./reset.css";
+@import "./variables.css";
+@import "./fonts.css";
+
+/* Base styles */
+body {
+	font: var(--font-medium);
+	background-color: var(--color-base-background-primary);
+	color: var(--color-text-primary);
+
+}
+#root {
+	margin: 0 auto;
+	max-width: 768px;
+	padding: 12px 16px;
+}
+
+a {
+	color: inherit;
+	text-decoration: none;
+}
+
+ul {
+	list-style: none;
+}
+
+button {
+	cursor: pointer;
+}

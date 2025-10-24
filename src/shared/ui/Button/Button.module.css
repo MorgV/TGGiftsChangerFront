@@ -1,0 +1,35 @@
+.button {
+	border-radius: 12px;
+	font: var(--font-medium);
+	cursor: pointer;
+	transition: background-color 0.2s;
+	color: var(--color-text-primary);
+	border: none;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 4px;
+	user-select: none;
+}
+
+.button:disabled {
+	cursor: not-allowed;
+	background-color: var(--color-base-background-primary);
+}
+
+.fullWidth {
+	width: 100%;
+}
+
+.primary {
+	background-color: var(--color-generic-primary);
+}
+
+.secondary {
+	background-color: var(--color-base-background-primary);
+	color: var(--color-text-primary);
+}
+
+.wrapper {
+	border-radius: 12px;
+}
