@@ -7,7 +7,6 @@ body {
 	font: var(--font-medium);
 	background-color: var(--color-base-background-primary);
 	color: var(--color-text-primary);
-
 }
 #root {
 	margin: 0 auto;
