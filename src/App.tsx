@@ -1,7 +1,7 @@
-import { HomePage } from "./modules/Home/ui/Page/HomePage.tsx";
+import { AppRoutes } from "./shared/ui/Layouts/AppRoutes/AppRoutes.tsx";
 
 function App() {
-	return <HomePage />;
+	return <AppRoutes />;
 }
 
 export default App;

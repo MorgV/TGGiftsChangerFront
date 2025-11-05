@@ -5,13 +5,14 @@
 /* Base styles */
 body {
 	font: var(--font-medium);
+	height: 100%; /* важно для flex-обертки */
+	overflow: hidden; /* запрещаем скролл body */
 	background-color: var(--color-base-background-primary);
 	color: var(--color-text-primary);
 }
 #root {
 	margin: 0 auto;
-	max-width: 768px;
-	padding: 12px 16px;
+	height: 100%; /* растягиваем на всю высоту body */
 }
 
 a {

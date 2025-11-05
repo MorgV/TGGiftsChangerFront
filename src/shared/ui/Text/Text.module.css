@@ -1,9 +1,11 @@
 .text {
+	/* общий сброс/стили для текста */
 	margin: 0;
 	padding: 0;
+	color: var(--color-text-primary); /* цвет по умолчанию */
 }
 
-/* predefined variants */
+/* Variants */
 .title {
 	font: var(--font-title);
 }
@@ -28,7 +30,7 @@
 	font: var(--font-small-2);
 }
 
-/* predefined colors */
+/* Predefined colors */
 .color-primary {
 	color: var(--color-text-primary);
 }

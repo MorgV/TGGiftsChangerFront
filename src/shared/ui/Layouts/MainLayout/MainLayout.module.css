@@ -1,0 +1,56 @@
+/* MainLayout.module.css */
+
+/* Обертка миниаппа Telegram */
+.wrapper {
+	display: flex;
+	flex-direction: column;
+	width: 100%;
+	height: 100vh; /* Телеграм миниапп обычно использует весь доступный экран */
+	overflow: hidden;
+}
+
+/* Основной контент (скроллируемый, если контента больше, чем доступная высота) */
+.mainContent {
+	flex: 1;
+	overflow-y: auto;
+	padding: 10px;
+	box-sizing: border-box;
+}
+
+/* Футер */
+.footer {
+	flex-shrink: 0; /* Не сжимается, всегда видно */
+	background-color: #f8f8f8;
+	padding: 10px 0;
+	border-top: 1px solid #ddd;
+	display: flex;
+	justify-content: center;
+	position: relative; /* Можно убрать fixed, если wrapper ограничивает высоту */
+}
+
+/* Навигация */
+.nav {
+	display: flex;
+	justify-content: space-around;
+	width: 100%;
+	max-width: 500px; /* Ограничение для компактной панели */
+}
+
+/* Ссылки */
+.nav a {
+	text-decoration: none;
+	color: #333;
+	padding: 5px 10px;
+	border-radius: 4px;
+	transition: background-color 0.2s;
+}
+
+.nav a:hover {
+	background-color: #e0e0e0;
+}
+
+.nav a.active {
+	font-weight: bold;
+	color: #007bff;
+	background-color: #e6f0ff;
+}

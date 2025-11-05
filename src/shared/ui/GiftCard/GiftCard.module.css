@@ -1,0 +1,15 @@
+.card {
+	background-color: var(--color-card-background);
+	padding: 15px;
+	border-radius: 10px;
+	display: flex;
+	flex-direction: column;
+}
+
+.title {
+	margin-bottom: 10px;
+}
+
+.description {
+	margin: 0;
+}

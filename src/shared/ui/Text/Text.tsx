@@ -5,34 +5,22 @@ import styles from "./Text.module.css";
 type Variant = "title" | "header" | "large" | "medium" | "small" | "small-2";
 type PredefinedColor = "primary" | "secondary" | "secondary-2" | "inverse" | "brand";
 
-type FontSize = Variant;
-type LineHeight = Variant;
-type FontFamily = Variant;
-type FontWeight = Variant;
-
 type TextBaseProps = {
 	as?: ElementType;
 	variant?: Variant;
-	fontSize?: FontSize;
-	lineHeight?: LineHeight;
-	fontFamily?: FontFamily;
-	fontWeight?: FontWeight;
+	fontSize?: string;
+	lineHeight?: string;
+	fontFamily?: string;
+	fontWeight?: string;
 	className?: string;
 	style?: CSSProperties;
 	children: ReactNode;
 };
+
 type Color = PredefinedColor | (string & {});
 
 type TextProps = TextBaseProps & {
 	color?: Color;
-};
-
-const toCssVar = (
-	type: "font-size" | "line-height" | "font-family" | "font-weight",
-	value?: string,
-): string | undefined => {
-	if (!value) return undefined;
-	return `var(--${type}-${value})`;
 };
 
 const predefinedColors = new Set(["primary", "secondary", "secondary-2", "inverse", "brand"]);
@@ -54,11 +42,13 @@ export const Text = memo(function Text(props: TextProps) {
 
 	const isPredefinedColor = color ? predefinedColors.has(color as string) : false;
 
+	// 🔹 если есть variant — тянем шрифт из CSS переменной, иначе используем обычные свойства
 	const cssVars: CSSProperties = {
-		...(fontSize ? { fontSize: toCssVar("font-size", fontSize) } : {}),
-		...(lineHeight ? { lineHeight: toCssVar("line-height", lineHeight) } : {}),
-		...(fontFamily ? { fontFamily: toCssVar("font-family", fontFamily) } : {}),
-		...(fontWeight ? { fontWeight: toCssVar("font-weight", fontWeight) } : {}),
+		...(variant ? { font: `var(--font-${variant})` } : {}),
+		...(fontSize ? { fontSize } : {}),
+		...(lineHeight ? { lineHeight } : {}),
+		...(fontFamily ? { fontFamily } : {}),
+		...(fontWeight ? { fontWeight } : {}),
 		...(color ? (isPredefinedColor ? {} : { color }) : {}),
 	};
 
@@ -66,8 +56,8 @@ export const Text = memo(function Text(props: TextProps) {
 		<Component
 			className={classNames(
 				styles.text,
-				variant ? styles[variant] : undefined,
-				isPredefinedColor ? styles[`color-${color}`] : undefined,
+				variant && styles[variant],
+				isPredefinedColor && styles[`color-${color}`],
 				className,
 			)}
 			style={{ ...cssVars, ...style }}

@@ -1,0 +1,32 @@
+.checkbox {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: var(--size, 28px);
+	height: var(--size, 28px);
+	border: 2px solid var(--border-color, #ccc);
+	border-radius: 8px;
+	cursor: pointer;
+	transition: all 0.2s ease;
+}
+
+.checkbox:hover {
+	border-color: var(--color-border);
+}
+
+.checkbox.checked {
+	background-color: var(--color-text-brand);
+	border-color: var(--color-border);
+}
+
+.checkIcon {
+	width: 60%;
+	height: 60%;
+	color: var(--color-generic-primary);
+}
+
+.hiddenInput {
+	position: absolute;
+	opacity: 0;
+	pointer-events: none;
+}

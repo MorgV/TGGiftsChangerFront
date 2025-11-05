@@ -1,35 +1,30 @@
 .button {
-	border-radius: 12px;
-	font: var(--font-medium);
-	cursor: pointer;
-	transition: background-color 0.2s;
-	color: var(--color-text-primary);
 	border: none;
-	display: flex;
+	width: 100%;
+	padding: 10px 20px;
+	border-radius: 6px;
+	cursor: pointer;
+	display: inline-flex;
 	align-items: center;
 	justify-content: center;
-	gap: 4px;
-	user-select: none;
-}
-
-.button:disabled {
-	cursor: not-allowed;
-	background-color: var(--color-base-background-primary);
-}
-
-.fullWidth {
-	width: 100%;
 }
 
 .primary {
-	background-color: var(--color-generic-primary);
+	background-color: var(--color-text-brand);
 }
 
 .secondary {
-	background-color: var(--color-base-background-primary);
-	color: var(--color-text-primary);
+	background-color: var(--color-card-background);
 }
 
-.wrapper {
-	border-radius: 12px;
+.success {
+	background-color: var(--color-status-success);
+}
+
+.error {
+	background-color: var(--color-status-error);
+}
+
+.warning {
+	background-color: var(--color-status-warning);
 }

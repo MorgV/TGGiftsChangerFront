@@ -1,0 +1,26 @@
+.searchWrapper {
+	position: relative;
+	display: flex;
+	align-items: center;
+	width: 100%;
+}
+
+.icon {
+	position: absolute;
+	left: 12px;
+	top: 50%;
+	transform: translateY(-50%);
+	color: var(--color-text-secondary);
+	pointer-events: none;
+}
+
+/* ⬇️ ключевой момент — усиливаем приоритет */
+.searchWrapper :global(input) {
+	width: 100%;
+	padding: 10px 12px 10px 35px;
+	box-sizing: border-box;
+}
+
+.searchWrapper :global(input)::placeholder {
+	color: var(--color-text-secondary);
+}

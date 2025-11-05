@@ -1,26 +1,36 @@
-import { memo } from "react";
+import React, { type ButtonHTMLAttributes } from "react";
 import classNames from "classnames";
-import type { ReactNode, ButtonHTMLAttributes } from "react";
+import { Text } from "../Text/Text";
 import styles from "./Button.module.css";
 
-type ButtonVariant = "primary" | "secondary";
-
 type ButtonProps = ButtonHTMLAttributes<HTMLButtonElement> & {
-	variant?: ButtonVariant;
-	children: ReactNode;
-	className?: string;
-	fullWidth?: boolean;
+	label: string;
+	variant?: "primary" | "secondary" | "success" | "error" | "warning";
+	textSize?: "title" | "header" | "large" | "medium" | "small" | "small-2";
 };
 
-export const Button = memo(function Button(props: ButtonProps) {
-	const { variant = "primary", children, className, ...rest } = props;
+export const Button: React.FC<ButtonProps> = ({
+	label,
+	variant = "primary",
+	textSize = "medium",
+	className,
+	style,
+	...rest
+}) => {
+	const buttonClass = classNames(styles.button, styles[variant], className);
 
 	return (
 		<button
-			className={classNames(styles.button, styles[variant], className)}
+			className={buttonClass}
+			style={style}
 			{...rest}
 		>
-			{children}
+			<Text
+				variant={textSize}
+				color="primary"
+			>
+				{label}
+			</Text>
 		</button>
 	);
-});
+};
